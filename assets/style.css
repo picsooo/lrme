@@ -271,3 +271,5 @@ dd{font-size:1.08rem;font-weight:500}
   .bar i{transform:none}
   html{scroll-behavior:auto}
 }
+
+#nl-badge-frame{display:none!important}
