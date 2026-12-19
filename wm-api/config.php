@@ -11,5 +11,5 @@ return [
     'mysql_pass'  => '',
     // Compte créé au premier lancement (à changer ensuite dans Réglages)
     'admin_user'  => 'admin',
-    'admin_pass'  => 'Lrme-13f3ea',
+    'admin_pass'  => 'A-DEFINIR-AVANT-MISE-EN-LIGNE',
 ];
