@@ -1,0 +1,5 @@
+wm-api/data/*.sqlite*
+uploads/*
+!uploads/.htaccess
+!uploads/index.html
+*.zip

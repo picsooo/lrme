@@ -6,6 +6,8 @@
   stick(); window.addEventListener('scroll', stick, { passive: true });
 
   var burger = d.querySelector('.burger'), nav = d.getElementById('nav');
+  var here = location.pathname.split('/').pop() || 'index.html';
+  [].forEach.call(nav.querySelectorAll('a'), function (x) { if ((x.getAttribute('href') || '') === here) x.setAttribute('aria-current', 'page'); });
   burger.addEventListener('click', function () {
     var open = nav.classList.toggle('open');
     burger.setAttribute('aria-expanded', open);
@@ -42,7 +44,7 @@
 
   var list = d.getElementById('people');
   if (list) {
-    var cards = [].slice.call(list.children), q = d.getElementById('q'), btns = d.querySelectorAll('.fbtns button'),
+    var cards = [].filter.call(list.children, function (c) { return c.tagName !== 'TEMPLATE'; }), q = d.getElementById('q'), btns = d.querySelectorAll('.fbtns button'),
         cnt = d.getElementById('count'), empty = d.getElementById('empty'), f = 'all';
     function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
     function apply() {

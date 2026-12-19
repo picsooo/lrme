@@ -1,0 +1,724 @@
+{
+ "content": {
+  "general": {
+   "logo": "assets/logo-lrme.jpg",
+   "nom": "LRM&E",
+   "baseline": "Ressources Minérales & Énergétiques",
+   "nom_complet": "Laboratoire Ressources Minérales et Énergétiques",
+   "nom_ar": "مخبر الموارد المعدنية و الطاقوية",
+   "rattachement": "Département Gisements Miniers et Pétroliers\nFaculté des Hydrocarbures et de la Chimie\nUniversité M’hamed Bougara de Boumerdès",
+   "copyright": "© 2026 LRM&E — FHC / UMBB"
+  },
+  "contact": {
+   "email": "s.benayad@univ-boumerdes.dz",
+   "tel": "024 79 50 63",
+   "fax": "024 79 51 62",
+   "ville": "Avenue de l’Indépendance, 35000 Boumerdès",
+   "adresse": "Département Gisements Miniers et Pétroliers\nFaculté des Hydrocarbures et de la Chimie\nUniversité M’hamed Bougara\nAvenue de l’Indépendance\n35000 Boumerdès, Algérie"
+  },
+  "hero": {
+   "surtitre": "FHC · Université M’hamed Bougara de Boumerdès",
+   "titre": "Lire le sous-sol,\n*de la roche mère au réservoir.*",
+   "texte": "Le Laboratoire Ressources Minérales et Énergétiques réunit 35 chercheurs autour de l’étude des bassins sédimentaires algériens, de leurs hydrocarbures, de leurs ressources minérales et de leur environnement.",
+   "bouton1": "Découvrir les équipes",
+   "bouton2": "Le laboratoire"
+  },
+  "chiffres": {
+   "annee": "2006",
+   "annee_label": "Année de création\ndu laboratoire",
+   "equipes_label": "Équipes\nde recherche",
+   "membres_label": "Chercheurs\net enseignants-chercheurs",
+   "doctorants_label": "Doctorants\nen formation"
+  },
+  "intro": {
+   "surtitre": "Le laboratoire",
+   "titre": "Un laboratoire de la Faculté des Hydrocarbures et de la Chimie.",
+   "texte": "Créé en 2006 au sein du Département Gisements Miniers et Pétroliers, le LRM&E travaille dans le domaine des sciences de la Terre et des planètes. Ses équipes couvrent toute la chaîne de l’exploration : caractérisation et modélisation des réservoirs, prospection des accumulations d’hydrocarbures, étude des roches mères et des gisements non conventionnels, hydrogéologie et géoenvironnement.",
+   "lien": "Fiche d’identité du laboratoire"
+  },
+  "equipes_sec": {
+   "surtitre": "Équipes de recherche",
+   "titre": "Quatre équipes, quatre profondeurs de lecture."
+  },
+  "bandeau": {
+   "mots": [
+    "Réservoirs",
+    "Modélisation",
+    "Bassins sédimentaires",
+    "Stratigraphie",
+    "Sédimentologie",
+    "Pétrographie",
+    "Paléogéographie",
+    "Hydrocarbures",
+    "Prospection",
+    "Roches mères",
+    "Habitats compliqués",
+    "Champs gaziers",
+    "Dynamique des fluides",
+    "Maturation",
+    "Non-conventionnel",
+    "Roches compactes",
+    "Eau",
+    "Hydraulique",
+    "Intelligence artificielle",
+    "Mécanique des fluides",
+    "Résidus miniers"
+   ]
+  },
+  "direction": {
+   "surtitre": "Direction",
+   "nom": "Pr. Soumya BENAYAD",
+   "fonction": "Directrice du Laboratoire Ressources Minérales et Énergétiques (LRM&E)",
+   "texte": "Directrice du laboratoire depuis mai 2023, responsable de l’équipe « Exploration des bassins sédimentaires ».",
+   "bouton": "Contacter le laboratoire"
+  },
+  "rattachement": {
+   "etablissement": "Université M’hamed Bougara de Boumerdès",
+   "faculte": "Hydrocarbures et Chimie (FHC)",
+   "departement": "Gisements Miniers et Pétroliers",
+   "domaine": "Sciences de la Terre et des planètes"
+  },
+  "labo_page": {
+   "titre": "Ressources minérales\n*et énergétiques.*",
+   "texte": "Une structure de recherche agréée, rattachée à la Faculté des Hydrocarbures et de la Chimie de l’Université M’hamed Bougara de Boumerdès."
+  },
+  "labo": {
+   "surtitre": "Présentation",
+   "titre": "Comprendre les bassins sédimentaires pour mieux les explorer.",
+   "intro": "Le Laboratoire Ressources Minérales et Énergétiques (LRM&E) a été créé par l’arrêté n° 59 du 26 juin 2006. Il relève du grand domaine « Sciences de la terre et de l’univers » et du domaine « Sciences de la Terre et des planètes ».",
+   "paragraphes": [
+    "Ses quatre équipes travaillent sur la caractérisation, la modélisation et l’évaluation des réservoirs, la stratigraphie et la sédimentologie de la plate-forme saharienne et du nord de l’Algérie, la prospection des accumulations d’hydrocarbures, l’exploration des bassins sédimentaires — roches mères et gisements non conventionnels — ainsi que l’eau, le sol et le géoenvironnement.",
+    "Le laboratoire accueille 16 doctorants, encadrés par ses enseignants-chercheurs, et associe des chercheurs d’autres établissements : Université de Ouargla, Université de Tizi Ouzou, Université Sétif 1, ENSA d’Alger et CRAAG."
+   ]
+  },
+  "fiche": {
+   "surtitre": "Fiche d’identité",
+   "titre": "Le LRM&E en quelques lignes.",
+   "lignes": [
+    {
+     "label": "Intitulé",
+     "valeur": "Laboratoire Ressources Minérales et Énergétiques"
+    },
+    {
+     "label": "Intitulé en langue nationale",
+     "valeur": "مخبر الموارد المعدنية و الطاقوية"
+    },
+    {
+     "label": "Acronyme",
+     "valeur": "LRM&E"
+    },
+    {
+     "label": "Création",
+     "valeur": "Arrêté n° 59 du 26 juin 2006"
+    },
+    {
+     "label": "Établissement",
+     "valeur": "Université M’hamed Bougara de Boumerdès"
+    },
+    {
+     "label": "Faculté",
+     "valeur": "Faculté des Hydrocarbures et de la Chimie"
+    },
+    {
+     "label": "Département",
+     "valeur": "Gisements Miniers et Pétroliers"
+    },
+    {
+     "label": "Domaine",
+     "valeur": "Sciences de la Terre et des planètes"
+    },
+    {
+     "label": "Directrice",
+     "valeur": "Pr. Soumya BENAYAD, depuis le 9 mai 2023"
+    },
+    {
+     "label": "Précédent directeur",
+     "valeur": "Pr. Moussa SADAOUI"
+    }
+   ]
+  },
+  "effectifs_sec": {
+   "surtitre": "Effectifs",
+   "note": "Répartition par grade, toutes équipes confondues."
+  },
+  "organisation": {
+   "surtitre": "Organisation",
+   "titre": "Les équipes et leurs responsables."
+  },
+  "equipes_page": {
+   "titre": "Quatre équipes,\n*un même terrain.*",
+   "texte": "Du réservoir à la nappe d’eau souterraine, chaque équipe explore une facette des bassins sédimentaires."
+  },
+  "membres_page": {
+   "titre": "35 chercheurs,\n*quatre équipes.*",
+   "texte": "Enseignants-chercheurs, chercheurs associés et doctorants du laboratoire."
+  },
+  "publications_page": {
+   "titre": "Publications\n*et travaux.*",
+   "texte": "Articles, communications, ouvrages et thèses des membres du laboratoire.",
+   "vide": "La liste des publications du laboratoire sera publiée ici prochainement."
+  },
+  "projets_page": {
+   "titre": "Projets\n*de recherche.*",
+   "texte": "Les projets portés par les équipes du laboratoire.",
+   "vide": "Les projets de recherche du laboratoire seront présentés ici prochainement."
+  },
+  "blog_page": {
+   "titre": "Actualités\n*du laboratoire.*",
+   "texte": "Séminaires, journées d’étude, soutenances et vie du laboratoire."
+  },
+  "contact_page": {
+   "titre": "Écrire\n*au laboratoire.*",
+   "texte": "Collaboration de recherche, doctorat, stage ou demande d’information : la direction du laboratoire vous répond."
+  },
+  "_menu": {
+   "items": [
+    {
+     "label": "Accueil",
+     "url": "index.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Le laboratoire",
+     "url": "laboratoire.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Équipes",
+     "url": "equipes.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Membres",
+     "url": "membres.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Publications",
+     "url": "publications.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Projets",
+     "url": "projets.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Actualités",
+     "url": "blog.html",
+     "btn": false,
+     "cls": ""
+    },
+    {
+     "label": "Contact",
+     "url": "contact.html",
+     "btn": false,
+     "cls": ""
+    }
+   ]
+  }
+ },
+ "items": {
+  "equipes": [
+   {
+    "_slug": "e1",
+    "titre_court": "Réservoirs & séries sédimentaires",
+    "titre": "Caractérisation, modélisation et évaluation des réservoirs — Stratigraphie, sédimentologie et paléogéographie des séries sédimentaires de la plate-forme saharienne et du nord de l’Algérie",
+    "accroche": "Décrire les réservoirs, en qualité comme en quantité, et reconstituer l’histoire des dépôts qui les ont formés.",
+    "responsable": "CHAOUCHI Rabah",
+    "mots": [
+     "Caractérisation",
+     "Évaluation",
+     "Réservoirs",
+     "Modélisation",
+     "Bassins sédimentaires",
+     "Stratigraphie",
+     "Sédimentologie",
+     "Pétrographie",
+     "Paléogéographie"
+    ],
+    "description": [
+     {
+      "titre": "Caractérisation, modélisation et évaluation des réservoirs",
+      "texte": "Le thème de recherche réside dans la caractérisation qualitative et quantitative des différents réservoirs des bassins sédimentaires. Sur le plan qualitatif, il s’agit de déterminer et d’évaluer les paramètres pétrophysiques et géologiques, de suivre leur évolution latéralement et en profondeur et de les corréler, afin de délimiter l’extension des réservoirs, y compris à la verticale. Ces paramètres servent ensuite à l’évaluation quantitative, c’est-à-dire au calcul des réserves, puis à la modélisation des réservoirs, qui donne une image des changements lithologiques et pétrophysiques. Ce modèle offre une vue d’ensemble pour une meilleure exploration et exploitation des bassins sédimentaires."
+     },
+     {
+      "titre": "Stratigraphie, sédimentologie et paléogéographie",
+      "texte": "Les travaux s’appuient sur les études sédimentologiques, avec le découpage séquentiel des différents niveaux réservoirs et la détermination des milieux de dépôt. La pétrographie permet d’identifier les types de ciments et de minéraux, leur pourcentage et leur influence sur la matrice et sur les propriétés pétrophysiques des réservoirs, latéralement comme verticalement. La détermination des types de dépôts, de leur milieu et de leur origine est nécessaire pour tracer la paléogéographie de la région d’étude."
+     }
+    ]
+   },
+   {
+    "_slug": "e2",
+    "titre_court": "Prospection des hydrocarbures",
+    "titre": "Recherche et prospection des accumulations d’hydrocarbures",
+    "accroche": "De la géophysique au forage : localiser les pièges et dater la génération des hydrocarbures.",
+    "responsable": "SADAOUI Moussa",
+    "mots": [
+     "Hydrocarbures",
+     "Accumulation",
+     "Méthodes",
+     "Recherche",
+     "Prospection",
+     "Bassins sédimentaires",
+     "Algérie"
+    ],
+    "description": [
+     {
+      "titre": "",
+      "texte": "La recherche et la prospection des accumulations d’hydrocarbures dans les bassins sédimentaires font appel à plusieurs méthodes. La géophysique d’abord, base de la détermination de l’architecture des bassins ; la géologie de surface ensuite, avec le levé géologique ; le forage enfin, qui vient confirmer cette architecture. Les puits et les études géophysiques et géologiques constituent une base de données pour la suite : l’étude des propriétés pétrophysiques des réservoirs, de leur répartition horizontale et verticale et de leur influence sur l’écoulement des fluides, pendant la migration comme pendant la production."
+     },
+     {
+      "titre": "",
+      "texte": "L’étude de la roche mère est nécessaire pour connaître le potentiel pétrolier de la région, le moment de la génération des hydrocarbures, leur nature et leur quantité. Pour localiser les accumulations, des études structurales déterminent l’âge de formation des pièges ; la corrélation entre le temps de génération des hydrocarbures et le temps de formation des pièges permet enfin d’identifier les accumulations."
+     }
+    ]
+   },
+   {
+    "_slug": "e3",
+    "titre_court": "Exploration des bassins sédimentaires",
+    "titre": "Exploration des bassins sédimentaires",
+    "accroche": "Roches mères, réservoirs complexes et gisements non conventionnels du Sud saharien.",
+    "responsable": "BENAYAD Soumya",
+    "mots": [
+     "Roches mères",
+     "Habitats compliqués",
+     "Champs gaziers",
+     "Dynamique des fluides",
+     "Maturation",
+     "Non-conventionnel",
+     "Roches compactes"
+    ],
+    "description": [
+     {
+      "titre": "",
+      "texte": "La consommation énergétique étant en constante accélération, les ressources destinées à la satisfaire doivent suivre. L’équipe aborde cet enjeu par l’étude des roches mères du territoire national, d’une part, et par celle des gisements d’hydrocarbures situés dans des habitats rendus complexes par la lithologie de leur réservoir, d’autre part. Sur le plan expérimental, les essais sont menés surtout dans les champs gaziers du Sud saharien. L’approche théorique vise une meilleure définition des milieux poreux que présentent ces réservoirs souterrains."
+     },
+     {
+      "titre": "",
+      "texte": "Pour déterminer les conditions d’exploitabilité et d’exploitation, l’équipe cherche à définir ou à améliorer la dynamique des fluides à récupérer, en étudiant les caractéristiques pétrophysiques en général et la perméabilité en particulier. L’étude de la maturation de la matière organique explique la transformation de ce matériel, réputé riche en carbone organique total. Plusieurs champs sont étudiés dans le cadre de mémoires de fin d’études consacrés aux gisements de type non conventionnel : hydrocarbures contenus dans des roches mères en formation et en attente d’expulsion, ou prisonniers de milieux rocheux à faible mobilité."
+     }
+    ]
+   },
+   {
+    "_slug": "e4",
+    "titre_court": "Eau, sol & géoenvironnement",
+    "titre": "Eau, sol et géoenvironnement : impact sur l’exploration des hydrocarbures et des ressources minérales",
+    "accroche": "Hydrogéologie, dépollution des sols et intelligence artificielle au service des ressources aquifères.",
+    "responsable": "HOUARI Khemissi",
+    "mots": [
+     "Eau",
+     "Hydraulique",
+     "Intelligence artificielle",
+     "Mécanique des fluides",
+     "Résidus miniers"
+    ],
+    "description": [
+     {
+      "titre": "",
+      "texte": "La gestion des différentes facettes scientifiques et techniques de l’hydrogéologie orientée « géoenvironnement » contribue à la maîtrise du risque environnemental : localiser les nappes d’eau souterraines, en évaluer la qualité et la quantité, construire des ouvrages de captage, installer des systèmes de pompage, protéger les nappes, entretenir les systèmes d’exploitation, caractériser et restaurer des sites contaminés, assurer le suivi environnemental, rechercher et évaluer des sites d’enfouissement, contrôler la gestion et la valorisation des déchets et résidus miniers."
+     },
+     {
+      "titre": "",
+      "texte": "Les méthodologies d’estimation du risque environnemental à partir de données de terrain sont exploitées pour illustrer le mérite des différentes techniques de dépollution des sols. Une attention particulière est portée aux contaminants à phase liquide non aqueuse (NAPL) et à l’application de l’intelligence artificielle à la caractérisation et à la gestion des ressources aquifères, ainsi qu’à la dimension qualitative du sous-sol dans le contexte des pollutions industrielles et des processus de migration et de dispersion souterraines."
+     }
+    ]
+   }
+  ],
+  "membres": [
+   {
+    "nom": "CHAOUCHI Rabah",
+    "nom_ar": "شاوشي رابح",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "AKNOUCHE Hamid",
+    "nom_ar": "أكنوش حميد",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "ABAIDIA Saddik El Hak",
+    "nom_ar": "عبايدية صديق الحق",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "BAOUCHE Rafik",
+    "nom_ar": "بعوش رفيق",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "ZELLOUF Khemissi",
+    "nom_ar": "زلوف خميسي",
+    "grade": "mcb",
+    "statut": "permanent",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "SAIFI Samira",
+    "nom_ar": "صايفي سميرة",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "2016",
+    "encadrant": "CHAOUCHI Rabah",
+    "role": ""
+   },
+   {
+    "nom": "DEBIANE Kahina",
+    "nom_ar": "دبيان كهينة",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "2016",
+    "encadrant": "CHAOUCHI Rabah",
+    "role": ""
+   },
+   {
+    "nom": "BOUCHENE Hocine",
+    "nom_ar": "أبوشن حسين",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "2015",
+    "encadrant": "CHAOUCHI Rabah",
+    "role": ""
+   },
+   {
+    "nom": "BERREHAIL Amel",
+    "nom_ar": "برحايل أمال",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "2015",
+    "encadrant": "CHAOUCHI Rabah",
+    "role": ""
+   },
+   {
+    "nom": "AKBI Hichem",
+    "nom_ar": "أقبي هشام",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e1",
+    "etablissement": "",
+    "depuis": "2015",
+    "encadrant": "CHAOUCHI Rabah",
+    "role": ""
+   },
+   {
+    "nom": "SADAOUI Moussa",
+    "nom_ar": "سعداوي موسى",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "LOUMI Khaled",
+    "nom_ar": "لومي خالد",
+    "grade": "mca",
+    "statut": "permanent",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "BACHENINE Arbia",
+    "nom_ar": "بشنين عربية",
+    "grade": "maa",
+    "statut": "permanent",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "YMMEL Hayet",
+    "nom_ar": "إيمال حياة",
+    "grade": "mrb",
+    "statut": "permanent",
+    "equipe": "e2",
+    "etablissement": "CRAAG",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "YAHIAOUI Lamia",
+    "nom_ar": "يحياوي لامية",
+    "grade": "maa",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2018/2019",
+    "encadrant": "SADAOUI Moussa",
+    "role": ""
+   },
+   {
+    "nom": "FEDLAOUI Hadj",
+    "nom_ar": "فدلاوي حاج",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2018/2019",
+    "encadrant": "SADAOUI Moussa",
+    "role": ""
+   },
+   {
+    "nom": "TIOURGUIOUINE Rachid",
+    "nom_ar": "تيورقيوين رشيد",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2017",
+    "encadrant": "SADAOUI Moussa",
+    "role": ""
+   },
+   {
+    "nom": "BEROUR Hassina",
+    "nom_ar": "برور حسينة",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2015",
+    "encadrant": "LOUMI Khaled",
+    "role": ""
+   },
+   {
+    "nom": "ZEGRIR Habiba",
+    "nom_ar": "زقرير حبيبة",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2020/2021",
+    "encadrant": "LOUMI Khaled",
+    "role": ""
+   },
+   {
+    "nom": "KENANE Sarah",
+    "nom_ar": "كنان سارة",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2015",
+    "encadrant": "LOUMI Khaled",
+    "role": ""
+   },
+   {
+    "nom": "CHIKHI Mohamed Moudjehaz Edine",
+    "nom_ar": "شيخي محمد مجهز الدين",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e2",
+    "etablissement": "",
+    "depuis": "2015",
+    "encadrant": "LOUMI Khaled",
+    "role": ""
+   },
+   {
+    "nom": "BENAYAD Soumya",
+    "nom_ar": "بن عياد سمية",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": "Directrice du laboratoire"
+   },
+   {
+    "nom": "HACINI Rachid",
+    "nom_ar": "حاسيني رشيد",
+    "grade": "mca",
+    "statut": "permanent",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "BELKACEMI Amel",
+    "nom_ar": "بلقاسمي أمال",
+    "grade": "mcb",
+    "statut": "permanent",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "DJEROUIT Nadia",
+    "nom_ar": "جرويت نادية",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "2011",
+    "encadrant": "BADDARI Kamel",
+    "role": ""
+   },
+   {
+    "nom": "ALLEUG Hocine",
+    "nom_ar": "علاق حسين",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "2023",
+    "encadrant": "BENAYAD Soumya",
+    "role": ""
+   },
+   {
+    "nom": "LAOUAR Abdelaaziz",
+    "nom_ar": "لعور عبد العزيز",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "2023",
+    "encadrant": "BENAYAD Soumya",
+    "role": ""
+   },
+   {
+    "nom": "AZRARAK Mohamed Mounir",
+    "nom_ar": "أزراراق محمد منير",
+    "grade": "doc",
+    "statut": "doctorant",
+    "equipe": "e3",
+    "etablissement": "",
+    "depuis": "2023",
+    "encadrant": "BENAYAD Soumya",
+    "role": ""
+   },
+   {
+    "nom": "HOUARI Khemissi",
+    "nom_ar": "هواري خميسي",
+    "grade": "mca",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "ALI ZERROUKI Ahmed",
+    "nom_ar": "علي زروقي أحمد",
+    "grade": "pr",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "Université de Ouargla",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "MOHAMMEDI Zékari",
+    "nom_ar": "محمدي زيكاري",
+    "grade": "mca",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "ENSA (ex-INA), Alger",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "BRAHMI Ghanem",
+    "nom_ar": "براهمي غانم",
+    "grade": "mcb",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "Université de Tizi Ouzou",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "HAMRELAINE Messaoud",
+    "nom_ar": "حمرالعين مسعود",
+    "grade": "mcb",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "Université Sétif 1",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "BENNOUI Foudil",
+    "nom_ar": "بن نوي فوصيل",
+    "grade": "maa",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   },
+   {
+    "nom": "CHABANI Omar",
+    "nom_ar": "شعباني عمر",
+    "grade": "mab",
+    "statut": "permanent",
+    "equipe": "e4",
+    "etablissement": "",
+    "depuis": "",
+    "encadrant": "",
+    "role": ""
+   }
+  ],
+  "publications": [],
+  "projets": []
+ }
+}

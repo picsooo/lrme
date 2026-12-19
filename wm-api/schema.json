@@ -1,0 +1,826 @@
+{
+ "site": "LRM&E",
+ "site_url": "../index.html",
+ "forms": {},
+ "collections": {
+  "equipes": {
+   "label": "Équipes",
+   "icon": "users",
+   "title": "titre_court",
+   "subtitle": "responsable",
+   "slug": true,
+   "fields": [
+    {
+     "k": "titre_court",
+     "label": "Nom court (cartes et menus)",
+     "required": true
+    },
+    {
+     "k": "titre",
+     "label": "Intitulé complet",
+     "type": "textarea",
+     "required": true
+    },
+    {
+     "k": "accroche",
+     "label": "Phrase d'accroche",
+     "type": "textarea"
+    },
+    {
+     "k": "responsable",
+     "label": "Responsable (NOM Prénom)",
+     "hint": "Écrivez-le exactement comme dans la fiche du membre, ex. CHAOUCHI Rabah."
+    },
+    {
+     "k": "mots",
+     "label": "Mots-clés",
+     "type": "list"
+    },
+    {
+     "k": "description",
+     "label": "Programme de recherche",
+     "type": "rows",
+     "hint": "Un paragraphe par ligne. Le sous-titre est facultatif.",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Sous-titre"
+      },
+      {
+       "k": "texte",
+       "label": "Paragraphe",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  "membres": {
+   "label": "Membres",
+   "icon": "users",
+   "title": "nom",
+   "subtitle": "nom_ar",
+   "fields": [
+    {
+     "k": "nom",
+     "label": "NOM Prénom",
+     "required": true,
+     "hint": "Nom de famille en MAJUSCULES, puis le prénom. Ex. BENAYAD Soumya"
+    },
+    {
+     "k": "nom_ar",
+     "label": "Nom en arabe"
+    },
+    {
+     "k": "statut",
+     "label": "Statut",
+     "type": "select",
+     "options": [
+      [
+       "permanent",
+       "Enseignant-chercheur / chercheur"
+      ],
+      [
+       "doctorant",
+       "Doctorant"
+      ]
+     ]
+    },
+    {
+     "k": "grade",
+     "label": "Grade",
+     "type": "select",
+     "options": [
+      [
+       "pr",
+       "Professeur"
+      ],
+      [
+       "mca",
+       "Maître de conférences A"
+      ],
+      [
+       "mcb",
+       "Maître de conférences B"
+      ],
+      [
+       "maa",
+       "Maître assistant A"
+      ],
+      [
+       "mab",
+       "Maître assistant B"
+      ],
+      [
+       "dr",
+       "Directeur de recherche"
+      ],
+      [
+       "mra",
+       "Maître de recherche A"
+      ],
+      [
+       "mrb",
+       "Maître de recherche B"
+      ],
+      [
+       "cr",
+       "Chargé de recherche"
+      ],
+      [
+       "doc",
+       "Doctorant"
+      ]
+     ]
+    },
+    {
+     "k": "equipe",
+     "label": "Équipe",
+     "type": "ref",
+     "coll": "equipes",
+     "required": true
+    },
+    {
+     "k": "etablissement",
+     "label": "Établissement (si autre que l'Université de Boumerdès)"
+    },
+    {
+     "k": "role",
+     "label": "Fonction au laboratoire",
+     "type": "select",
+     "options": [
+      "",
+      "Directrice du laboratoire",
+      "Directeur du laboratoire"
+     ]
+    },
+    {
+     "k": "depuis",
+     "label": "Doctorant : inscrit depuis",
+     "hint": "Ex. 2023 ou 2020/2021"
+    },
+    {
+     "k": "encadrant",
+     "label": "Doctorant : encadrant (NOM Prénom)"
+    }
+   ]
+  },
+  "publications": {
+   "label": "Publications",
+   "icon": "book",
+   "title": "titre",
+   "subtitle": "auteurs",
+   "fields": [
+    {
+     "k": "titre",
+     "label": "Titre",
+     "type": "textarea",
+     "required": true
+    },
+    {
+     "k": "auteurs",
+     "label": "Auteurs",
+     "hint": "Ex. BENAYAD S., ALLEUG H., LAOUAR A."
+    },
+    {
+     "k": "annee",
+     "label": "Année",
+     "type": "number",
+     "required": true
+    },
+    {
+     "k": "type",
+     "label": "Type",
+     "type": "select",
+     "options": [
+      [
+       "article",
+       "Article de revue"
+      ],
+      [
+       "communication",
+       "Communication"
+      ],
+      [
+       "these",
+       "Thèse soutenue"
+      ],
+      [
+       "ouvrage",
+       "Ouvrage / chapitre"
+      ],
+      [
+       "brevet",
+       "Brevet"
+      ]
+     ]
+    },
+    {
+     "k": "support",
+     "label": "Revue, conférence ou établissement",
+     "hint": "Ex. Journal of African Earth Sciences, vol. 12, p. 45-60"
+    },
+    {
+     "k": "lien",
+     "label": "Lien (DOI, ASJP, DSpace…)",
+     "type": "url"
+    },
+    {
+     "k": "equipe",
+     "label": "Équipe",
+     "type": "ref",
+     "coll": "equipes"
+    }
+   ]
+  },
+  "projets": {
+   "label": "Projets de recherche",
+   "icon": "layers",
+   "title": "titre",
+   "subtitle": "periode",
+   "fields": [
+    {
+     "k": "titre",
+     "label": "Intitulé du projet",
+     "type": "textarea",
+     "required": true
+    },
+    {
+     "k": "type",
+     "label": "Type",
+     "type": "select",
+     "options": [
+      [
+       "prfu",
+       "PRFU"
+      ],
+      [
+       "pnr",
+       "PNR"
+      ],
+      [
+       "international",
+       "Coopération internationale"
+      ],
+      [
+       "sectoriel",
+       "Projet sectoriel"
+      ],
+      [
+       "these",
+       "Recherche-formation (thèse)"
+      ],
+      [
+       "autre",
+       "Autre"
+      ]
+     ]
+    },
+    {
+     "k": "code",
+     "label": "Code du projet"
+    },
+    {
+     "k": "periode",
+     "label": "Période",
+     "hint": "Ex. 2024 – 2027"
+    },
+    {
+     "k": "porteur",
+     "label": "Porteur du projet"
+    },
+    {
+     "k": "equipe",
+     "label": "Équipe",
+     "type": "ref",
+     "coll": "equipes"
+    },
+    {
+     "k": "description",
+     "label": "Résumé",
+     "type": "textarea"
+    }
+   ]
+  }
+ },
+ "pages": [
+  {
+   "label": "Général",
+   "sections": [
+    {
+     "k": "general",
+     "label": "Identité & pied de page",
+     "fields": [
+      {
+       "k": "logo",
+       "label": "Logo du laboratoire",
+       "type": "image"
+      },
+      {
+       "k": "nom",
+       "label": "Nom court"
+      },
+      {
+       "k": "baseline",
+       "label": "Sous-titre du logo"
+      },
+      {
+       "k": "nom_complet",
+       "label": "Nom complet"
+      },
+      {
+       "k": "nom_ar",
+       "label": "Nom en arabe"
+      },
+      {
+       "k": "rattachement",
+       "label": "Rattachement (pied de page)",
+       "type": "textarea"
+      },
+      {
+       "k": "copyright",
+       "label": "Mention de copyright"
+      }
+     ]
+    },
+    {
+     "k": "contact",
+     "label": "Coordonnées",
+     "fields": [
+      {
+       "k": "email",
+       "label": "E-mail"
+      },
+      {
+       "k": "tel",
+       "label": "Téléphone"
+      },
+      {
+       "k": "fax",
+       "label": "Fax"
+      },
+      {
+       "k": "ville",
+       "label": "Adresse courte (pied de page)"
+      },
+      {
+       "k": "adresse",
+       "label": "Adresse complète",
+       "type": "textarea"
+      }
+     ]
+    },
+    {
+     "k": "direction",
+     "label": "Direction du laboratoire",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "nom",
+       "label": "Nom affiché"
+      },
+      {
+       "k": "fonction",
+       "label": "Fonction (page Contact)"
+      },
+      {
+       "k": "texte",
+       "label": "Texte (accueil)",
+       "type": "textarea"
+      },
+      {
+       "k": "bouton",
+       "label": "Texte du bouton"
+      }
+     ]
+    },
+    {
+     "k": "rattachement",
+     "label": "Rattachement (accueil)",
+     "fields": [
+      {
+       "k": "etablissement",
+       "label": "Établissement"
+      },
+      {
+       "k": "faculte",
+       "label": "Faculté"
+      },
+      {
+       "k": "departement",
+       "label": "Département"
+      },
+      {
+       "k": "domaine",
+       "label": "Domaine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Accueil",
+   "sections": [
+    {
+     "k": "hero",
+     "label": "Bannière principale",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte",
+       "type": "textarea"
+      },
+      {
+       "k": "bouton1",
+       "label": "Bouton principal"
+      },
+      {
+       "k": "bouton2",
+       "label": "Second bouton"
+      }
+     ]
+    },
+    {
+     "k": "chiffres",
+     "label": "Chiffres clés",
+     "fields": [
+      {
+       "k": "annee",
+       "label": "Année de création"
+      },
+      {
+       "k": "annee_label",
+       "label": "Libellé de l'année",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "equipes_label",
+       "label": "Libellé « équipes »",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "membres_label",
+       "label": "Libellé « chercheurs »",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "doctorants_label",
+       "label": "Libellé « doctorants »",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      }
+     ]
+    },
+    {
+     "k": "intro",
+     "label": "Présentation courte",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "titre",
+       "label": "Titre"
+      },
+      {
+       "k": "texte",
+       "label": "Texte",
+       "type": "textarea"
+      },
+      {
+       "k": "lien",
+       "label": "Texte du lien"
+      }
+     ]
+    },
+    {
+     "k": "equipes_sec",
+     "label": "Section « Équipes »",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "titre",
+       "label": "Titre"
+      }
+     ]
+    },
+    {
+     "k": "bandeau",
+     "label": "Bandeau défilant",
+     "fields": [
+      {
+       "k": "mots",
+       "label": "Thèmes de recherche",
+       "type": "list"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Le laboratoire",
+   "sections": [
+    {
+     "k": "labo_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      }
+     ]
+    },
+    {
+     "k": "labo",
+     "label": "Présentation",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "titre",
+       "label": "Titre"
+      },
+      {
+       "k": "intro",
+       "label": "Premier paragraphe (mis en avant)",
+       "type": "textarea"
+      },
+      {
+       "k": "paragraphes",
+       "label": "Paragraphes suivants",
+       "type": "list"
+      }
+     ]
+    },
+    {
+     "k": "fiche",
+     "label": "Fiche d'identité",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "titre",
+       "label": "Titre"
+      },
+      {
+       "k": "lignes",
+       "label": "Lignes de la fiche",
+       "type": "rows",
+       "fields": [
+        {
+         "k": "label",
+         "label": "Libellé"
+        },
+        {
+         "k": "valeur",
+         "label": "Valeur"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "k": "effectifs_sec",
+     "label": "Effectifs",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "note",
+       "label": "Note sous le titre"
+      }
+     ]
+    },
+    {
+     "k": "organisation",
+     "label": "Organisation",
+     "fields": [
+      {
+       "k": "surtitre",
+       "label": "Surtitre"
+      },
+      {
+       "k": "titre",
+       "label": "Titre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Équipes",
+   "sections": [
+    {
+     "k": "equipes_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Membres",
+   "sections": [
+    {
+     "k": "membres_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Publications",
+   "sections": [
+    {
+     "k": "publications_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      },
+      {
+       "k": "vide",
+       "label": "Message affiché tant que la rubrique est vide",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Projets",
+   "sections": [
+    {
+     "k": "projets_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      },
+      {
+       "k": "vide",
+       "label": "Message affiché tant que la rubrique est vide",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Actualités",
+   "sections": [
+    {
+     "k": "blog_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Page Contact",
+   "sections": [
+    {
+     "k": "contact_page",
+     "label": "En-tête de la page",
+     "fields": [
+      {
+       "k": "titre",
+       "label": "Titre",
+       "type": "rich",
+       "hint": "Un retour à la ligne = une nouvelle ligne. Un passage entre *étoiles* s'affiche en italique."
+      },
+      {
+       "k": "texte",
+       "label": "Texte d'introduction",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cms": {
+  "pages": true,
+  "blog": true,
+  "menu": true,
+  "blog_label": "Actualités"
+ },
+ "site_pages": [
+  [
+   "index.html",
+   "Accueil"
+  ],
+  [
+   "laboratoire.html",
+   "Le laboratoire"
+  ],
+  [
+   "equipes.html",
+   "Équipes"
+  ],
+  [
+   "membres.html",
+   "Membres"
+  ],
+  [
+   "publications.html",
+   "Publications"
+  ],
+  [
+   "projets.html",
+   "Projets de recherche"
+  ],
+  [
+   "blog.html",
+   "Actualités"
+  ],
+  [
+   "contact.html",
+   "Contact"
+  ]
+ ]
+}

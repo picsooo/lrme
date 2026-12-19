@@ -1,0 +1,11 @@
+# Aperçu statique : l'espace d'administration (PHP) ne tourne que sur l'hébergement de l'université.
+[[redirects]]
+  from = "/wm-api/*"
+  to = "/index.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/admin/*"
+  to = "/index.html"
+  status = 404
+  force = true
