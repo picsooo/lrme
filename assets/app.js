@@ -2,7 +2,7 @@
   var d = document, root = d.documentElement;
   root.classList.add('js');
   var top = d.getElementById('top');
-  function stick() { top.classList.toggle('stuck', window.scrollY > 30); }
+  function stick() { top.classList.toggle('stuck', top.getBoundingClientRect().top <= 0 && window.scrollY > 30); }
   stick(); window.addEventListener('scroll', stick, { passive: true });
 
   var burger = d.querySelector('.burger'), nav = d.getElementById('nav');
